@@ -48,7 +48,7 @@
 </style>
 </head>
 <body>
-<header class="hero"><div class="hero-in"><div><div class="eyebrow">Conselho & Diretoria · Hotelaria</div><h1>Performance <span>2026</span></h1><p>Morro dos Anjos Resort · Jan a Out/2026 · Fonte: Comercial</p></div><div class="hero-side"><div class="label">Realizado acumulado</div><div class="value">R$ 38,83 mi</div><div class="sub">109,0% da meta acumulada</div></div></div></header>
+<header class="hero"><div class="hero-in"><div><div class="eyebrow">Conselho & Diretoria · Hotelaria</div><h1>Performance <span>2026</span></h1><p>Morro dos Anjos Resort · Jan a Nov/2026 · Fonte: Comercial</p></div><div class="hero-side"><div class="label">Realizado acumulado</div><div class="value">R$ 38,83 mi</div><div class="sub">109,0% da meta acumulada</div></div></div></header>
 <nav class="tabs-wrap"><div class="tabs"><button class="tab active" data-tab="executiva">VISÃO EXECUTIVA</button><button class="tab" data-tab="detalhes">NÚMEROS DETALHADOS</button><button class="tab" data-tab="funil">FUNIL COMERCIAL</button></div></nav>
 
 <div class="shell">
@@ -56,8 +56,8 @@
   <div class="exec-summary"><div class="summary-mark">↑</div><div class="summary-text" id="execSummary"></div></div>
   <div class="kpis" id="execKpis"></div>
   <div class="main-grid">
-    <div class="card chart-card"><div class="card-head"><div><div class="card-title">Meta × Receita Realizada</div><div class="card-sub">Leitura mensal do desempenho comercial da hotelaria.</div></div><span class="badge">Jan–Out/2026</span></div><canvas id="metaChart" height="120"></canvas></div>
-    <div class="card chart-card"><div class="card-head"><div><div class="card-title">Resultado acumulado</div><div class="card-sub">Onde estamos em relação ao planejado.</div></div></div><div class="result-box" id="execResults"></div><div class="annual-goal"><div class="annual-goal-head"><div class="annual-goal-title">Meta anual 2026</div><div class="annual-goal-value" id="goalPct"></div></div><div class="annual-goal-track"><div class="annual-goal-fill" id="goalFill"></div></div><div class="annual-goal-foot" id="goalFoot"></div></div></div>
+    <div class="card chart-card"><div class="card-head"><div><div class="card-title">Meta × Receita Realizada</div><div class="card-sub">Leitura mensal do desempenho comercial da hotelaria.</div></div><span class="badge">Jan–Nov/2026</span></div><canvas id="metaChart" height="120"></canvas></div>
+    <div class="card chart-card"><div class="card-head"><div><div class="card-title">Resultado acumulado</div><div class="card-sub">Onde estamos em relação ao planejado.</div></div></div><div class="result-box" id="execResults"></div><div class="annual-goal"><div class="annual-goal-head"><div class="annual-goal-title">Meta anual 2026 (soma das metas mensais)</div><div class="annual-goal-value" id="goalPct"></div></div><div class="annual-goal-track"><div class="annual-goal-fill" id="goalFill"></div></div><div class="annual-goal-foot" id="goalFoot"></div></div></div>
   </div>
 
   <div class="origin-grid"><div class="card origin-main"><div class="card-head"><div><div class="card-title">Origem da Receita</div><div class="card-sub">Direto vs. indireto no acumulado.</div></div></div><div class="origin-split" id="originSplit"></div><div class="origin-chart-wrap"><div class="origin-chart-box"><canvas id="originChart" height="78"></canvas><div class="origin-chart-center"><div class="oc-big" id="directPct"></div><div class="oc-small">Receita Direta</div></div></div><div class="origin-mini-list"><div class="origin-mini-item"><span class="origin-mini-dot direct"></span><div class="origin-mini-copy"><strong>Canais diretos</strong>Booking Engine, Central e Grupos e Eventos.</div></div><div class="origin-mini-item"><span class="origin-mini-dot indirect"></span><div class="origin-mini-copy"><strong>Canais indiretos</strong>Agências e OTAs / Operadores.</div></div></div></div></div><div class="card origin-main"><div class="card-head"><div><div class="card-title">Composição por canal</div><div class="card-sub">Participação na receita acumulada.</div></div></div><div class="channel-list" id="channelList"></div><div class="channel-summary" id="channelSummary"></div></div></div>
@@ -65,14 +65,14 @@
 </section>
 
 <section id="detalhes" class="panel details-panel">
-  <div class="details-top"><div><h2>Números Detalhados</h2><p>Base mensal para consulta durante a reunião. Valores de Jan a Out/2026.</p></div><button class="print-btn" onclick="window.print()">Imprimir / Salvar PDF</button></div>
+  <div class="details-top"><div><h2>Números Detalhados</h2><p>Base mensal para consulta durante a reunião. Valores de Jan a Nov/2026. Indicadores comerciais de novembro: relatório de cotações exportado em 03/12, com registros da Central a partir de 03/11.</p></div><button class="print-btn" onclick="window.print()">Imprimir / Salvar PDF</button></div>
   <div class="table-wrap"><table class="data-table" id="detailTable"></table></div>
-  <div class="foot">Fonte: Comercial · ROAS = Receita Direta (Booking Engine + Central + Grupos e Eventos) ÷ Investimento em Ads.</div>
+  <div class="foot">Fonte: Comercial, Reservas e Cotações. Oportunidades da Central agrupadas por ID único, com primeira opção de preço por cotação (estimativa). Registros de novembro no relatório a partir de 03/11. ROAS = Receita Direta (Booking Engine + Central + Grupos e Eventos) ÷ Investimento em Ads.</div>
 </section>
 
 <section id="funil" class="panel funnel-panel">
   <div class="funnel-top">
-    <div><h2>Funil Comercial</h2><p>Jornada mensal de compra e geração de oportunidades comerciais. Selecione um mês para acompanhar o caminho do tráfego até receita e potencial de vendas. Dados de outubro consolidados das bases Comercial, Reservas e Cotações (Central).</p></div>
+    <div><h2>Funil Comercial</h2><p>Jornada mensal de compra e geração de oportunidades comerciais. Selecione um mês para acompanhar o caminho do tráfego até receita e potencial de vendas. Dados de novembro consolidados de Comercial, Reservas e Cotações da Central.</p></div>
     <div class="month-switch" id="monthSwitch"></div>
   </div>
 
@@ -89,7 +89,7 @@
 
   <div class="funnel-grid">
     <div class="funnel-card">
-      <div class="fc-head"><div><div class="fc-title">Jornada de Compra</div><div class="fc-sub">Leitura omnicanal: o usuário pode avançar pelo Booking Engine ou concluir com apoio da Central de Reservas.</div></div><span class="fc-badge" id="fcMonth">Out/26</span></div>
+      <div class="fc-head"><div><div class="fc-title">Jornada de Compra</div><div class="fc-sub">Leitura omnicanal: o usuário pode avançar pelo Booking Engine ou concluir com apoio da Central de Reservas.</div></div><span class="fc-badge" id="fcMonth">Nov/26</span></div>
       <div class="journey">
         <div class="journey-step s1" style="--w:100%"><div class="js-name">01 · Usuários do site</div><div><div class="js-val" id="jAcessos">—</div><div class="js-meta">Audiência digital</div></div></div>
         <div class="journey-step s2" id="jStepMotor" style="--w:88%"><div class="js-name">02 · Acessos ao Motor de Reservas</div><div><div class="js-val" id="jMotor">—</div><div class="js-meta" id="jMotorMeta">—</div></div></div>
@@ -126,57 +126,57 @@
     <div class="bottom-stat"><div class="l">ROAS Direto</div><div class="v" id="bRoas">—</div><div class="s">Receita direta ÷ Ads</div></div>
     <div class="bottom-stat"><div class="l">Receita Direta</div><div class="v" id="bDirect">—</div><div class="s" id="bDirectShare">—</div></div>
   </div>
-  <div class="foot">Fontes: Comercial, relatório diário de reservas e cotações do motor (outubro: apenas Central de Reservas). Cotações geradas/ganhas contabilizadas por ID único; valores financeiros calculados pela primeira opção de preço de cada ID (estimativa; cotações podem ter múltiplas opções, não somadas para evitar dupla contagem). Reservas por canal representam o relatório diário e não necessariamente o mesmo conjunto de cotações ganhas. Canal direto = Booking Engine + Central + Grupos e Eventos.</div>
+  <div class="foot">Fontes: Comercial, relatório de reservas por canal e cotações do motor (novembro: filtro Central de Reservas; registros a partir de 03/11). Cotações geradas/ganhas contabilizadas por ID único; valores financeiros calculados pela primeira opção de preço de cada ID (estimativa; cotações podem ter múltiplas opções, não somadas para evitar dupla contagem). Reservas por canal representam o relatório diário e não necessariamente o mesmo conjunto de cotações ganhas. Canal direto = Booking Engine + Central + Grupos e Eventos.</div>
 </section>
 </div>
 <script>
-const meses=['Jan','Fev','Mar','Abr','Mai','Jun','Jul','Ago','Set','Out'];
+const meses=['Jan','Fev','Mar','Abr','Mai','Jun','Jul','Ago','Set','Out','Nov'];
 const D={
- meta:[3393181,2941516,3441228,3402164,4074832,5308203,4410590,4165736,4482029,5137644],
- receita:[4907426,2450148,3810799,5698220,3091588,3128810,5866986,5795146,4077116,3828801],
- booking:[917777,430242,785453,1550906,408185,436279,924534,835397,694958,487339],
- central:[2233189,1139720,1809867,1878998,1032255,1326826,3083852,3091208,1777819,1693619],
- grupos:[400754,294898,557140,1485777,957355,640790,975448,907050,1011946,1050421],
- agencias:[767905,223562,342455,433981,300233,311983,471364,372285,328595,328633],
- otas:[587801,361726,315884,348558,393562,412933,411788,589207,263797,268789],
- reservas:[1085,652,1002,1236,665,828,1458,1507,1062,779],
- siteReservas:[228,143,275,464,165,144,291,270,172,127],
- centralReservas:[490,314,503,497,305,421,875,795,304,418],
- arpu:[4523,3758,3803,4610,4649,3779,4024,3845,3839,4915],
- ads:[27717,27061,27811,108463,44377,75391,95986,84302,69273,52487],
- atend:[8400,6476,13839,9353,4607,5200,10591,9307,8959,7998],
- opors:[5151,3350,8041,5013,1642,1940,5204,5209,4374,4006],
- valOp:[9491119,5421913,11750350,7031417,2039127,2571239,6228321,7689339,5928103,3753844],
- grpPot:[330924,308969,770227,724833,311898,61501,767298,538866,730691,387947],
- grpCot:[13,19,48,31,11,9,36,23,31,34],
- acessos:[64000,43000,62000,168000,25000,29000,45000,218000,195000,79000],
- motorAcessos:[41446,26427,42382,74945,16851,7831,15000,33251,34908,21965],
- centralOp:[4206,4101,5025,4491,3668,6064,15338,10080,6644,2928],
- centralWon:[154,85,289,211,150,250,752,584,316,111],
- centralGerado:[18590000,16720000,19980000,19750000,15120000,26240000,69330000,48400000,34190000,13466972.44],
- centralWonVal:[590000,250000,850000,670000,400000,840000,2670000,1940000,1210000,367509.98],
- centralLostVal:[18000000,16170000,19130000,19080000,14720000,25410000,66670000,46460000,32980000,13099462.46],
- add:[5400,3100,5400,7200,1600,739,2250,3500,3200,2300],
- siteReceita:[917777,430242,785453,1550906,408185,436279,924534,835397,694958,487339],
- crmRes:[23,23,20,49,38,27,6,74,10,7],crmVend:[75966,49418,54462,107160,84195,62460,13683,109143,15122,12021],
- infRes:[0,15,46,0,22,38,40,9,4,0],infVend:[0,43393,120971,0,50856,103111,130085,27966,11786,0],
- askRes:[0,0,1,9,0,5,12,6,22,7],askVend:[0,0,4246.02,33012.28,0,15672.04,35024.74,24713.82,91828.60,29238.7]
+ meta:[3393181, 2941516, 3441228, 3402164, 4074832, 5308203, 4410590, 4165736, 4482029, 5137644, 6000000],
+ receita:[4907426, 2450148, 3810799, 5698220, 3091588, 3128810, 5866986, 5795146, 4077116, 3828801, 6645532],
+ booking:[917777, 430242, 785453, 1550906, 408185, 436279, 924534, 835397, 694958, 487339, 1474620],
+ central:[2233189, 1139720, 1809867, 1878998, 1032255, 1326826, 3083852, 3091208, 1777819, 1693619, 2409378],
+ grupos:[400754, 294898, 557140, 1485777, 957355, 640790, 975448, 907050, 1011946, 1050421, 1855128],
+ agencias:[767905, 223562, 342455, 433981, 300233, 311983, 471364, 372285, 328595, 328633, 783750],
+ otas:[587801, 361726, 315884, 348558, 393562, 412933, 411788, 589207, 263797, 268789, 122656],
+ reservas:[1085, 652, 1002, 1236, 665, 828, 1458, 1507, 1062, 779, 1300],
+ siteReservas:[228,143,275,464,165,144,291,270,172,127,421],
+ centralReservas:[490,314,503,497,305,421,875,795,304,418,546],
+ arpu:[4523, 3758, 3803, 4610, 4649, 3779, 4024, 3845, 3839, 4915, 5112],
+ ads:[27717, 27061, 27811, 108463, 44377, 75391, 95986, 84302, 69273, 52487, 78610],
+ atend:[8400, 6476, 13839, 9353, 4607, 5200, 10591, 9307, 8959, 7998, 16096],
+ opors:[5151, 3350, 8041, 5013, 1642, 1940, 5204, 5209, 4374, 4006, 7626],
+ valOp:[9491119, 5421913, 11750350, 7031417, 2039127, 2571239, 6228321, 7689339, 5928103, 3753844, 8857656],
+ grpPot:[481335, 449388, 1120275, 1054251, 453647, 89452, 1116015, 783766, 1062770, 624031, 830622],
+ grpCot:[13, 19, 48, 31, 11, 8, 36, 23, 31, 34, 53],
+ acessos:[64000, 43000, 62000, 168000, 25000, 29000, 45000, 218000, 195000, 79000, 86000],
+ motorAcessos:[41446,26427,42382,74945,16851,7831,15000,33251,34908,21965,58546],
+ centralOp:[4206,4101,5025,4491,3668,6064,15338,10080,6644,2928,3601],
+ centralWon:[154,85,289,211,150,250,752,584,316,111,129],
+ centralGerado:[18590000,16720000,19980000,19750000,15120000,26240000,69330000,48400000,34190000,13466972.44,18041871.44],
+ centralWonVal:[590000,250000,850000,670000,400000,840000,2670000,1940000,1210000,367509.98,513850.61],
+ centralLostVal:[18000000,16170000,19130000,19080000,14720000,25410000,66670000,46460000,32980000,13099462.46,17528020.83],
+ add:[5400, 3100, 5400, 7200, 1600, 739, 2250, 3500, 3200, 2300, 5900],
+ siteReceita:[917777, 430242, 785453, 1550906, 408185, 436279, 924534, 835397, 694958, 487339, 1474620],
+ crmRes:[23, 23, 20, 49, 38, 27, 6, 74, 10, 8, 22],crmVend:[75966, 49418, 54462, 107160, 84195, 62460, 13683, 109143, 15122, 17851, 46896],
+ infRes:[0, 15, 46, 0, 22, 38, 40, 9, 4, 0, 0],infVend:[0, 43393, 120971, 0, 50856, 103111, 130085, 27966, 11786, 0, 0],
+ askRes:[0, 0, 1, 9, 0, 5, 12, 6, 22, 7, 8],askVend:[0, 0, 4246.02, 33012.28, 0, 15672.04, 35024.74, 24713.82, 91828.6, 29238.7, 37839.66]
 };
-const sum=a=>a.reduce((x,y)=>x+(Number.isFinite(y)?y:0),0);const direct=D.booking.map((v,i)=>v+D.central[i]+D.grupos[i]);const roas=direct.map((v,i)=>D.ads[i]?v/D.ads[i]:null);const reservasMidia=D.siteReservas.map((v,i)=>v+D.centralReservas[i]);const cpaMidia=D.ads.map((v,i)=>reservasMidia[i]?v/reservasMidia[i]:null);const txAdd=D.add.map((v,i)=>D.acessos[i]?v/D.acessos[i]*100:null);const txOp=D.opors.map((v,i)=>D.atend[i]?v/D.atend[i]*100:null);
+const sum=a=>a.reduce((x,y)=>x+(Number.isFinite(y)?y:0),0);const direct=D.booking.map((v,i)=>v+D.central[i]+D.grupos[i]);const roas=direct.map((v,i)=>D.ads[i]?v/D.ads[i]:null);const reservasMidia=D.siteReservas.map((v,i)=>v==null||D.centralReservas[i]==null?null:v+D.centralReservas[i]);const cpaMidia=D.ads.map((v,i)=>reservasMidia[i]?v/reservasMidia[i]:null);const txAdd=D.add.map((v,i)=>D.acessos[i]?v/D.acessos[i]*100:null);const txOp=D.opors.map((v,i)=>D.atend[i]?v/D.atend[i]*100:null);
 const brl=v=>v==null?'—':new Intl.NumberFormat('pt-BR',{style:'currency',currency:'BRL',maximumFractionDigits:0}).format(v);const num=v=>v==null?'—':new Intl.NumberFormat('pt-BR',{maximumFractionDigits:0}).format(v);const pct=v=>v==null?'—':v.toFixed(1).replace('.',',')+'%';
 
 
-const total=sum(D.receita), target=sum(D.meta), directTotal=sum(direct), indirectTotal=sum(D.agencias)+sum(D.otas), adTotal=sum(D.ads), annualGoal=51000000;
+const total=sum(D.receita), target=sum(D.meta), directTotal=sum(direct), indirectTotal=sum(D.agencias)+sum(D.otas), adTotal=sum(D.ads), annualGoal=51823177;
 const delta=total-target, attainment=total/target*100, directShare=directTotal/total*100, indirectShare=indirectTotal/total*100;
 const xfmt=v=>v==null?'—':v.toFixed(1).replace('.',',')+'x';
 const short=v=>'R$ '+(v/1e6).toFixed(2).replace('.',',')+' mi';
 const kpi=(label,value,sub,pill,cls='')=>`<div class="card kpi ${cls}"><div class="k-label">${label}</div><div class="k-value">${value}</div><div class="k-sub">${sub}</div><span class="pill ${cls==='orange'?'warn':'info'}">${pill}</span></div>`;
 document.querySelector('.hero-side .value').textContent=short(total);
 document.querySelector('.hero-side .sub').textContent=pct(attainment)+' da meta acumulada';
-document.getElementById('execSummary').innerHTML=`<strong>Até outubro, a hotelaria acumula ${short(total)} em receita — ${pct(Math.abs(attainment-100))} ${attainment>=100?'acima':'abaixo'} da meta do período.</strong> Outubro realizou ${short(D.receita[9])}, equivalente a ${pct(D.receita[9]/D.meta[9]*100)} da meta mensal. Os canais diretos representam ${pct(directShare)} da receita e o ROAS direto acumulado é de ${xfmt(directTotal/adTotal)}.`;
-document.getElementById('execKpis').innerHTML=kpi('Receita acumulada',short(total),'Meta Jan–Out: '+short(target),pct(attainment)+' da meta')+kpi('Outubro / 2026',short(D.receita[9]),'Meta do mês: '+short(D.meta[9]),pct(D.receita[9]/D.meta[9]*100)+' da meta mensal','orange')+kpi('Reservas acumuladas',num(sum(D.reservas)),num(D.reservas[9])+' reservas em outubro','Jan → Out/26','navy')+kpi('ROAS direto',xfmt(directTotal/adTotal),'Receita direta ÷ '+short(adTotal)+' em Ads',short(directTotal)+' em vendas diretas','green');
+document.getElementById('execSummary').innerHTML=`<strong>Até novembro, a hotelaria acumula ${short(total)} em receita — ${pct(Math.abs(attainment-100))} ${attainment>=100?'acima':'abaixo'} da meta do período.</strong> Novembro realizou ${short(D.receita[10])}, equivalente a ${pct(D.receita[10]/D.meta[10]*100)} da meta mensal. Os canais diretos representam ${pct(directShare)} da receita e o ROAS direto acumulado é de ${xfmt(directTotal/adTotal)}.`;
+document.getElementById('execKpis').innerHTML=kpi('Receita acumulada',short(total),'Meta Jan–Nov: '+short(target),pct(attainment)+' da meta')+kpi('Novembro / 2026',short(D.receita[10]),'Meta do mês: '+short(D.meta[10]),pct(D.receita[10]/D.meta[10]*100)+' da meta mensal','orange')+kpi('Reservas acumuladas',num(sum(D.reservas)),num(D.reservas[10])+' reservas em novembro','Jan → Nov/26','navy')+kpi('ROAS direto',xfmt(directTotal/adTotal),'Receita direta ÷ '+short(adTotal)+' em Ads',short(directTotal)+' em vendas diretas','green');
 const mini=(label,value,sub)=>`<div class="mini"><div class="ml">${label}</div><div class="mv">${value}</div><div class="ms">${sub}</div></div>`;
-document.getElementById('execResults').innerHTML=mini('Meta acumulada',short(target),'Jan–Out/26')+mini('Realizado',short(total),'Jan–Out/26')+mini('Atingimento',pct(attainment),'Meta do período')+mini('Saldo vs. meta',(delta>=0?'+':'−')+short(Math.abs(delta)),'Resultado acumulado');
+document.getElementById('execResults').innerHTML=mini('Meta acumulada',short(target),'Jan–Nov/26')+mini('Realizado',short(total),'Jan–Nov/26')+mini('Atingimento',pct(attainment),'Meta do período')+mini('Saldo vs. meta',(delta>=0?'+':'−')+short(Math.abs(delta)),'Resultado acumulado');
 document.getElementById('goalPct').textContent=pct(total/annualGoal*100)+' atingido';
 document.getElementById('goalFill').style.width=Math.min(100,total/annualGoal*100)+'%';
 document.getElementById('goalFoot').innerHTML=`<span><strong>${short(total)}</strong> realizados</span><span>Meta: <strong>${short(annualGoal)}</strong> · faltam <strong>${short(Math.max(0,annualGoal-total))}</strong></span>`;
@@ -193,15 +193,15 @@ new Chart(document.getElementById('originChart'),{type:'doughnut',data:{labels:[
 
 const rows=[
  {g:'Receita e Vendas'},
- {n:'Meta · Venda Vendida',a:D.meta,f:brl,acc:()=>brl(sum(D.meta))},{n:'Receita Total',a:D.receita,f:brl,acc:()=>brl(sum(D.receita))},{n:'Booking Engine',a:D.booking,f:brl,acc:()=>brl(sum(D.booking))},{n:'Central de Reservas',a:D.central,f:brl,acc:()=>brl(sum(D.central))},{n:'Grupos e Eventos',a:D.grupos,f:brl,acc:()=>brl(sum(D.grupos))},{n:'Agências',a:D.agencias,f:brl,acc:()=>brl(sum(D.agencias))},{n:'OTAs e Operadores',a:D.otas,f:brl,acc:()=>brl(sum(D.otas))},{n:'Reservas',a:D.reservas,f:num,acc:()=>num(sum(D.reservas))},{n:'Reservas Central de Reservas',a:D.centralReservas,f:num,acc:()=>num(sum(D.centralReservas))},{n:'Reservas Central + Booking',a:reservasMidia,f:num,acc:()=>num(sum(reservasMidia))},{n:'ARPU',a:D.arpu,f:brl,acc:()=>brl(sum(D.receita)/sum(D.reservas))},{n:'Investimento em Ads',a:D.ads,f:brl,acc:()=>brl(sum(D.ads))},{n:'CPA Central + Booking',a:cpaMidia,f:brl,acc:()=>brl(sum(D.ads)/sum(reservasMidia))},{n:'ROAS Direto',a:roas,f:v=>v.toFixed(1).replace('.',',')+'x',acc:()=> (sum(direct)/sum(D.ads)).toFixed(1).replace('.',',')+'x'},
+ {n:'Meta · Venda Vendida',a:D.meta,f:brl,acc:()=>brl(sum(D.meta))},{n:'Receita Total',a:D.receita,f:brl,acc:()=>brl(sum(D.receita))},{n:'Booking Engine',a:D.booking,f:brl,acc:()=>brl(sum(D.booking))},{n:'Central de Reservas',a:D.central,f:brl,acc:()=>brl(sum(D.central))},{n:'Grupos e Eventos',a:D.grupos,f:brl,acc:()=>brl(sum(D.grupos))},{n:'Agências',a:D.agencias,f:brl,acc:()=>brl(sum(D.agencias))},{n:'OTAs e Operadores',a:D.otas,f:brl,acc:()=>brl(sum(D.otas))},{n:'Reservas',a:D.reservas,f:num,acc:()=>num(sum(D.reservas))},{n:'Reservas Central de Reservas',a:D.centralReservas,f:num,acc:()=>num(sum(D.centralReservas.slice(0,10)))+'*'},{n:'Reservas Central + Booking',a:reservasMidia,f:num,acc:()=>num(sum(reservasMidia.slice(0,10)))+'*'},{n:'ARPU',a:D.arpu,f:brl,acc:()=>brl(sum(D.receita)/sum(D.reservas))},{n:'Investimento em Ads',a:D.ads,f:brl,acc:()=>brl(sum(D.ads))},{n:'CPA Central + Booking',a:cpaMidia,f:brl,acc:()=>brl(sum(D.ads.slice(0,10))/sum(reservasMidia.slice(0,10)))+'*'},{n:'ROAS Direto',a:roas,f:xfmt,acc:()=> (sum(direct)/sum(D.ads)).toFixed(1).replace('.',',')+'x'},
  {g:'Asksuite'},
  {n:'Atendimentos',a:D.atend,f:num,acc:()=>num(sum(D.atend))},{n:'Oportunidades',a:D.opors,f:num,acc:()=>num(sum(D.opors))},{n:'Taxa de Oportunidade',a:txOp,f:pct,acc:()=>pct(sum(D.opors)/sum(D.atend)*100)},{n:'Valor em Oportunidades',a:D.valOp,f:brl,acc:()=>brl(sum(D.valOp))},
  {g:'Asksuite · Grupos'},
  {n:'Potencial de Vendas',a:D.grpPot,f:brl,acc:()=>brl(sum(D.grpPot))},{n:'Cotações de Grupos',a:D.grpCot,f:num,acc:()=>num(sum(D.grpCot))},
  {g:'Site'},
- {n:'Usuários do site · GA4',a:D.acessos,f:num,acc:()=>num(sum(D.acessos))},{n:'Acessos ao Motor de Reservas',a:D.motorAcessos,f:num,acc:()=>num(sum(D.motorAcessos))},{n:'Add ao Carrinho',a:D.add,f:num,acc:()=>num(sum(D.add))},{n:'Taxa Add ao Carrinho',a:txAdd,f:pct,acc:()=>pct(sum(D.add)/sum(D.acessos)*100)},{n:'Reservas Booking Engine',a:D.siteReservas,f:num,acc:()=>num(sum(D.siteReservas))},{n:'Conversão Motor → Reserva Booking',a:D.siteReservas.map((v,i)=>D.motorAcessos[i]?v/D.motorAcessos[i]*100:null),f:pct,acc:()=>pct(sum(D.siteReservas)/sum(D.motorAcessos)*100)},{n:'Receita Booking Engine',a:D.siteReceita,f:brl,acc:()=>brl(sum(D.siteReceita))},
+ {n:'Usuários do site · GA4',a:D.acessos,f:num,acc:()=>num(sum(D.acessos))},{n:'Acessos ao Motor de Reservas',a:D.motorAcessos,f:num,acc:()=>num(sum(D.motorAcessos.slice(0,10)))+'*'},{n:'Add ao Carrinho',a:D.add,f:num,acc:()=>num(sum(D.add))},{n:'Taxa Add ao Carrinho',a:txAdd,f:pct,acc:()=>pct(sum(D.add)/sum(D.acessos)*100)},{n:'Reservas Booking Engine',a:D.siteReservas,f:num,acc:()=>num(sum(D.siteReservas.slice(0,10)))+'*'},{n:'Conversão Motor → Reserva Booking',a:D.siteReservas.map((v,i)=>D.motorAcessos[i]?v/D.motorAcessos[i]*100:null),f:pct,acc:()=>pct(sum(D.siteReservas.slice(0,10))/sum(D.motorAcessos.slice(0,10))*100)+'*'},{n:'Receita Booking Engine',a:D.siteReceita,f:brl,acc:()=>brl(sum(D.siteReceita))},
  {g:'Central · Motor de Reservas'},
- {n:'Oportunidades geradas',a:D.centralOp,f:num,acc:()=>num(sum(D.centralOp))},{n:'Oportunidades ganhas',a:D.centralWon,f:num,acc:()=>num(sum(D.centralWon))},{n:'% ganhas',a:D.centralWon.map((v,i)=>D.centralOp[i]?v/D.centralOp[i]*100:null),f:pct,acc:()=>pct(sum(D.centralWon)/sum(D.centralOp)*100)},{n:'Valor gerado',a:D.centralGerado,f:brl,acc:()=>brl(sum(D.centralGerado))},
+ {n:'Oportunidades geradas',a:D.centralOp,f:num,acc:()=>num(sum(D.centralOp.slice(0,10)))+'*'},{n:'Oportunidades ganhas',a:D.centralWon,f:num,acc:()=>num(sum(D.centralWon.slice(0,10)))+'*'},{n:'% ganhas',a:D.centralWon.map((v,i)=>D.centralOp[i]?v/D.centralOp[i]*100:null),f:pct,acc:()=>pct(sum(D.centralWon.slice(0,10))/sum(D.centralOp.slice(0,10))*100)+'*'},{n:'Valor gerado',a:D.centralGerado,f:brl,acc:()=>brl(sum(D.centralGerado.slice(0,10)))+'*'},
  {g:'CRM'},
  {n:'Reservas CRM',a:D.crmRes,f:num,acc:()=>num(sum(D.crmRes))},{n:'Vendas CRM',a:D.crmVend,f:brl,acc:()=>brl(sum(D.crmVend))},
  {g:'Influenciadores'},
@@ -215,7 +215,7 @@ const table=document.getElementById('detailTable');table.innerHTML='<thead><tr><
 /* FUNIL COMERCIAL INTERATIVO */
 const mesLabels=meses.map(m=>m+'/26');
 const monthSwitch=document.getElementById('monthSwitch');
-monthSwitch.innerHTML='<button type="button" class="month-btn" data-mi="acc">ACUMULADO 2026</button>'+mesLabels.map((m,i)=>'<button type="button" class="month-btn '+(i===9?'active':'')+'" data-mi="'+i+'">'+m+'</button>').join('');
+monthSwitch.innerHTML='<button type="button" class="month-btn" data-mi="acc">ACUMULADO 2026</button>'+mesLabels.map((m,i)=>'<button type="button" class="month-btn '+(i===10?'active':'')+'" data-mi="'+i+'">'+m+'</button>').join('');
 const moneyCompact=v=>v==null?'—':'R$ '+(v>=1000000?(v/1000000).toFixed(2).replace('.',',')+' mi':(v/1000).toFixed(0).replace('.',',')+' mil');
 
 const val=(a,i)=>i==='acc'?(a.some(x=>x==null)?null:sum(a)):a[i];
@@ -227,52 +227,66 @@ function setSegments(idA,idB,a,b){
 }
 
 function renderFunnel(i){
-
-  const isAcc=i==='acc';
-  const acessos=val(D.acessos,i), motor=val(D.motorAcessos,i), add=val(D.add,i), bookingRes=val(D.siteReservas,i), centralRes=val(D.centralReservas,i), centralWon=val(D.centralWon,i), reservasDiretas=bookingRes+centralRes;
-  const receita=val(D.receita,i), bookingRec=val(D.siteReceita,i), centralRec=val(D.central,i), centralWonVal=isAcc?9420000:val(D.centralWonVal,i), receitaBC=bookingRec+centralRec;
-  const reservasTotais=val(D.reservas,i), atend=val(D.atend,i), op=val(D.opors,i), valAsk=val(D.valOp,i), ads=val(D.ads,i), cOp=val(D.centralOp,i), cGer=val(D.centralGerado,i), cLost=val(D.centralLostVal,i);
-  const dir=isAcc?sum(direct):direct[i];
-  const tSiteMotor=acessos&&motor!=null?motor/acessos*100:null, tMotorAdd=motor?add/motor*100:0, tMotorBooking=motor?bookingRes/motor*100:0, tCentralMotor=motor?centralRes/motor*100:0, tDirectMotor=motor?reservasDiretas/motor*100:0, tCentralWin=cOp?centralWon/cOp*100:0;
-  const tOp=atend?op/atend*100:0, ticket=op?valAsk/op:0, cpa=reservasDiretas?ads/reservasDiretas:0, r=ads?dir/ads:0, share=receita?dir/receita*100:0;
-
-  document.getElementById('fcMonth').textContent=isAcc?'Jan–Out/26':mesLabels[i];
-  document.getElementById('fkAcessos').textContent=num(acessos);
-  document.getElementById('fkMotor').textContent=num(motor); document.getElementById('fkMotorSub').textContent=pct(tSiteMotor)+' dos usuários do site';
-  document.getElementById('fkReservas').textContent=num(reservasDiretas); document.getElementById('fkReservasSub').textContent=num(bookingRes)+' Booking + '+num(centralRes)+' Central';
-  document.getElementById('fkReceita').textContent=moneyCompact(receitaBC); document.getElementById('fkRoas').textContent=moneyCompact(bookingRec)+' Booking + '+moneyCompact(centralRec)+' Central';
-  document.getElementById('fkOpors').textContent=num(op); document.getElementById('fkTaxaOp').textContent=pct(tOp)+' dos atendimentos';
-  document.getElementById('fkCentralOp').textContent=num(cOp); document.getElementById('fkCentralOpSub').textContent=num(centralWon)+' ganhas · '+pct(tCentralWin);
-
-  document.getElementById('jAcessos').textContent=num(acessos);
-  document.getElementById('jMotor').textContent=num(motor); document.getElementById('jMotorMeta').textContent=pct(tSiteMotor)+' dos usuários do site';
-  document.getElementById('jAdd').textContent=num(add); document.getElementById('jAddMeta').textContent=pct(tMotorAdd)+' dos acessos ao motor';
-  document.getElementById('jResTotal').textContent=num(reservasDiretas)+' total · '+pct(tDirectMotor)+' do motor'; document.getElementById('jBookingRes').textContent=num(bookingRes); document.getElementById('jCentralRes').textContent=num(centralRes); document.getElementById('jBookingResPct').textContent=pct(tMotorBooking)+' do motor'; document.getElementById('jCentralResPct').textContent=pct(tCentralMotor)+' do motor';
-  document.getElementById('jRecTotal').textContent=moneyCompact(receitaBC); document.getElementById('jBookingRec').textContent=moneyCompact(bookingRec); document.getElementById('jCentralRec').textContent=moneyCompact(centralRec);
-  document.getElementById('jBookingRecPct').textContent=pct(tMotorBooking)+' do motor'; document.getElementById('jCentralRecPct').textContent=pct(tCentralMotor)+' do motor';
-  setSegments('segBookingRes','segCentralRes',bookingRes,centralRes); setSegments('segBookingRec','segCentralRec',bookingRec,centralRec);
-  const widthMotor=Math.max(78,Math.min(94,76+(tSiteMotor||0)*.13));
-  const widthAdd=Math.max(68,Math.min(86,66+tMotorAdd*.18));
-  const tAddRes=add&&bookingRes!=null&&centralRes!=null?reservasDiretas/add*100:0;
-  const widthRes=Math.max(46,Math.min(widthAdd-4,40+tAddRes*.9));
-  const widthRec=Math.max(40,Math.min(widthRes-4,widthRes-4));
+  const isAcc=i==='acc', incomplete=isAcc && D.motorAcessos.some(v=>v==null);
+  const get=(a)=>val(a,i);
+  const acessos=get(D.acessos), motor=get(D.motorAcessos), add=get(D.add);
+  const bookingRes=get(D.siteReservas), centralRes=get(D.centralReservas);
+  const centralWon=get(D.centralWon), cOp=get(D.centralOp);
+  const reservasDiretas=bookingRes==null||centralRes==null?null:bookingRes+centralRes;
+  const receita=get(D.receita), bookingRec=get(D.siteReceita), centralRec=get(D.central);
+  const receitaBC=bookingRec==null||centralRec==null?null:bookingRec+centralRec;
+  const atend=get(D.atend), op=get(D.opors), valAsk=get(D.valOp), ads=get(D.ads);
+  const cGer=get(D.centralGerado), cLost=get(D.centralLostVal);
+  const centralWonVal=get(D.centralWonVal), dir=isAcc?sum(direct):direct[i];
+  const ratio=(a,b)=>a==null||b==null||b===0?null:a/b*100;
+  const tSiteMotor=ratio(motor,acessos), tMotorAdd=ratio(add,motor);
+  const tMotorBooking=ratio(bookingRes,motor), tCentralWin=ratio(centralWon,cOp);
+  const tOp=ratio(op,atend), ticket=ratio(valAsk,op)==null?null:valAsk/op;
+  const cpa=reservasDiretas?ads/reservasDiretas:null, r=ads?dir/ads:null, share=ratio(dir,receita);
+  const write=(id,value)=>document.getElementById(id).textContent=value;
+  const fmtRatio=(a,b)=>pct(ratio(a,b));
+  write('fcMonth',isAcc?'Jan–Nov/26':mesLabels[i]);
+  write('fkAcessos',num(acessos));write('fkMotor',num(motor));write('fkMotorSub',tSiteMotor==null?'Dado pendente':pct(tSiteMotor)+' dos usuários do site');
+  write('fkReservas',num(reservasDiretas));write('fkReservasSub',reservasDiretas==null?'Detalhamento pendente':num(bookingRes)+' Booking + '+num(centralRes)+' Central');
+  write('fkReceita',moneyCompact(receitaBC));write('fkRoas',moneyCompact(bookingRec)+' Booking + '+moneyCompact(centralRec)+' Central');
+  write('fkOpors',num(op));write('fkTaxaOp',pct(tOp)+' dos atendimentos');
+  write('fkCentralOp',num(cOp));write('fkCentralOpSub',cOp==null?'Dados da Central pendentes':num(centralWon)+' ganhas · '+pct(tCentralWin));
+  write('jAcessos',num(acessos));write('jMotor',num(motor));write('jMotorMeta',tSiteMotor==null?'Dado pendente':pct(tSiteMotor)+' dos usuários do site');
+  write('jAdd',num(add));write('jAddMeta',tMotorAdd==null?'Taxa indisponível':pct(tMotorAdd)+' dos acessos ao motor');
+  write('jResTotal',reservasDiretas==null?'Dados pendentes':num(reservasDiretas)+' total');
+  write('jBookingRes',num(bookingRes));write('jCentralRes',num(centralRes));
+  write('jBookingResPct',bookingRes==null?'Pendente':fmtRatio(bookingRes,reservasDiretas)+' das diretas');
+  write('jCentralResPct',centralRes==null?'Pendente':fmtRatio(centralRes,reservasDiretas)+' das diretas');
+  write('jRecTotal',moneyCompact(receitaBC));write('jBookingRec',moneyCompact(bookingRec));write('jCentralRec',moneyCompact(centralRec));
+  write('jBookingRecPct',fmtRatio(bookingRec,receitaBC)+' da receita');
+  write('jCentralRecPct',fmtRatio(centralRec,receitaBC)+' da receita');
+  if(reservasDiretas!=null)setSegments('segBookingRes','segCentralRes',bookingRes,centralRes);
+  else setSegments('segBookingRes','segCentralRes',50,50);
+  if(receitaBC!=null)setSegments('segBookingRec','segCentralRec',bookingRec,centralRec);
+  const widthMotor=tSiteMotor==null?88:Math.max(78,Math.min(94,76+tSiteMotor*.13));
+  const widthAdd=tMotorAdd==null?79:Math.max(68,Math.min(86,66+tMotorAdd*.18));
+  const widthRes=70, widthRec=61;
   document.getElementById('jStepMotor').style.setProperty('--w',widthMotor+'%');
   document.getElementById('jStepAdd').style.setProperty('--w',widthAdd+'%');
   document.getElementById('jStepRes').style.setProperty('--w',widthRes+'%');
   document.getElementById('jStepRec').style.setProperty('--w',widthRec+'%');
-  document.getElementById('mSiteMotor').textContent=pct(tSiteMotor); document.getElementById('mMotorBooking').textContent=pct(tMotorBooking); document.getElementById('mCentralWin').textContent=pct(tCentralWin);
-
-  document.getElementById('aOpors').textContent=num(op); document.getElementById('aOpMeta').textContent=pct(tOp)+' dos '+num(atend)+' atendimentos';
-  document.getElementById('aVal').textContent=moneyCompact(valAsk); document.getElementById('aTicket').textContent='Ticket potencial médio: '+brl(ticket);
-  document.getElementById('cOpors').textContent=num(cOp); document.getElementById('cOpMeta').textContent=num(centralWon)+' ganhas · '+pct(tCentralWin)+' de ganho';
-  document.getElementById('cVal').textContent=moneyCompact(cGer); document.getElementById('cValMeta').textContent='Valor gerado em oportunidades';
-  document.getElementById('mTaxOp').textContent=pct(tOp); document.getElementById('mCentralWon').textContent=num(centralWon); document.getElementById('mCentralWonSub').textContent=pct(tCentralWin)+' das oportunidades';
-  document.getElementById('mCentralWonVal').textContent=moneyCompact(centralWonVal); document.getElementById('mCentralLostVal').textContent='Perdido: '+moneyCompact(cLost);
-
-  document.getElementById('bAds').textContent=brl(ads); document.getElementById('bCpa').textContent=brl(cpa); document.getElementById('bRoas').textContent=xfmt(r); document.getElementById('bDirect').textContent=moneyCompact(dir); document.getElementById('bDirectShare').textContent=pct(share)+(isAcc?' da receita acumulada':' da receita do mês');
+  write('mSiteMotor',pct(tSiteMotor));write('mMotorBooking',pct(tMotorBooking));write('mCentralWin',pct(tCentralWin));
+  write('aOpors',num(op));write('aOpMeta',pct(tOp)+' dos '+num(atend)+' atendimentos');
+  write('aVal',moneyCompact(valAsk));write('aTicket','Ticket potencial médio: '+brl(ticket));
+  write('cOpors',num(cOp));write('cOpMeta',cOp==null?'Pendente':num(centralWon)+' ganhas · '+pct(tCentralWin)+' de ganho');
+  write('cVal',moneyCompact(cGer));write('cValMeta',cGer==null?'Dado pendente':'Valor gerado em oportunidades');
+  write('mTaxOp',pct(tOp));write('mCentralWon',num(centralWon));write('mCentralWonSub',cOp==null?'Dado pendente':pct(tCentralWin)+' das oportunidades');
+  write('mCentralWonVal',moneyCompact(centralWonVal));write('mCentralLostVal','Perdido: '+moneyCompact(cLost));
+  write('bAds',brl(ads));write('bCpa',brl(cpa));write('bRoas',xfmt(r));
+  write('bDirect',moneyCompact(dir));write('bDirectShare',pct(share)+(isAcc?' da receita acumulada':' da receita do mês'));
+  const note=document.querySelector('.funnel-callout div');
+  if(isAcc && incomplete) note.innerHTML='<strong>Acumulado Jan–Nov:</strong> indicadores consolidados, com cotações da Central agrupadas por ID único.';
+  else if(i===10)note.innerHTML='<strong>Novembro:</strong> dados do Booking Engine, Central e motor atualizados. Cotações filtradas por criador @morrodosanjos.com.br, agrupadas por ID único. <strong>Atenção:</strong> o primeiro registro da Central na exportação é de 03/11; a cobertura dos dias 1 e 2 não está confirmada. Valores financeiros estimados pela primeira opção de preço de cada cotação.';
+  else note.innerHTML='<strong>Leitura das oportunidades:</strong> Asksuite e Central/Motor são apresentados separadamente para evitar dupla contagem. Na Central, as oportunidades são as cotações dos usuários corporativos, agrupadas por ID.';
 }
+
 monthSwitch.querySelectorAll('.month-btn').forEach(btn=>btn.addEventListener('click',()=>{monthSwitch.querySelectorAll('.month-btn').forEach(b=>b.classList.toggle('active',b===btn));renderFunnel(btn.dataset.mi==='acc'?'acc':Number(btn.dataset.mi));}));
-renderFunnel(9);
+renderFunnel(10);
 
 document.querySelectorAll('.tab').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b===btn));document.querySelectorAll('.panel').forEach(p=>p.classList.toggle('active',p.id===btn.dataset.tab));window.scrollTo({top:0,behavior:'smooth'})}));
 </script>
